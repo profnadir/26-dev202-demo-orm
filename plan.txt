@@ -1,0 +1,13 @@
+- sql DB::
+- QueryBuilder
+- ORM : Object Relational Mapping
+
+$con->exec("select * from stagiaires");
+$con->exec("select * from stagiaires where id=1");
+
+Elequent
+
+ORM : Stagiaire::destroy(1);
+
+
+- les relation entres les entités
